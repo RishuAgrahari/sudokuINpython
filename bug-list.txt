@@ -5,4 +5,3 @@ role (jobs) ------------------------->
 checking - rishu / priya 
 
 
-input method + score - prince
